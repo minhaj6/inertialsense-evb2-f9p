@@ -1,0 +1,7 @@
+# Logged data, conversions and logger output stay out of the repository
+*.ubx
+ubx/
+rinex/
+*.obs
+*.nav
+log-ubx.out
